@@ -1,86 +1,67 @@
 <div align="center">
 
-# Hi, I'm Keerthivasan 👋
+<h1>Keerthivasan K S</h1>
 
-**AI & Data Science Undergraduate** · Building ML systems and contributing to open source
+<p>
+  <strong>AI &amp; Data Science Undergraduate</strong> · Building explainable ML systems, full-stack web apps, and open-source integrations
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerthivasanks/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kskvasan2007@gmail.com)
+<p>
+  <a href="https://www.linkedin.com/in/keerthivasanks/"><img src="https://img.shields.io/badge/LinkedIn-09090B?style=flat-square&logo=linkedin&logoColor=FAFAFA" alt="LinkedIn" /></a>
+  <a href="mailto:kskvasan2007@gmail.com"><img src="https://img.shields.io/badge/Email-09090B?style=flat-square&logo=gmail&logoColor=FAFAFA" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Chennai%2C%20India-1C1C1F?style=flat-square&labelColor=09090B" alt="Location" />
+</p>
 
 </div>
 
 ---
 
-### About Me
+### About
 
-I'm a B.Tech Artificial Intelligence & Data Science student at Saveetha Engineering College, Chennai. I build end-to-end ML systems — from model training to production APIs — and contribute integration plugins to open-source projects.
+B.Tech. student in **Artificial Intelligence & Data Science** at Saveetha Engineering College (`2024 – 2028`, CGPA **8.41**). I focus on taking ideas from model or spec to tested, containerized software — and contributing integration plugins to open-source TypeScript repositories.
 
-Recently I built an explainable fraud-detection pipeline (XGBoost + SHAP, 98.2% ROC-AUC) and shipped two merged integration plugins to **Corsair**, an open-source project, adding LLM provider support with typed validation and full test coverage.
-
-- 🔭 Currently building **[Fraud Detection System](https://github.com/KSKeerthivasan/Fraud-Detection)** — an explainable, production-style ML pipeline
-- 🌱 Learning: Docker, CI/CD, and deeper backend architecture
-- 💬 Ask me about: XGBoost, FastAPI, SHAP explainability, or open-source contribution workflows
-- 📫 Reach me: kskvasan2007@gmail.com
-
----
-
-### Tech Stack
-
-**Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Machine Learning**
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-2C7FB8?style=flat-square)
-![SHAP](https://img.shields.io/badge/SHAP-8A2BE2?style=flat-square)
-
-**Backend & Web**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Tools & DevOps**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+- **Experience:** Data Science Intern at **BICS Global**, Chennai (`Jul – Aug 2025`)
+- **Recognition:** National Finalist at **[CodeStar 30](https://wecodecoders.in/verify/CS30-8CD2ZU)** (`Oct – Nov 2026`) — **19th / 50 finalist teams** selected from **1,092 teams** (Team Leader, *Axiom One*)
+- **Core Languages:** Java, SQL, TypeScript, and Python (for ML & backend projects)
 
 ---
 
 ### Featured Projects
 
-**[Explainable Financial Fraud Detection](https://github.com/KSKeerthivasan/Fraud-Detection)**
-End-to-end credit-card fraud detection pipeline — XGBoost with SMOTE + Stratified K-Fold CV, a FastAPI inference service with Bayesian probability recalibration, a Streamlit dashboard, and SHAP-based explainability. Dockerized, with CI via GitHub Actions.
-`Python` `XGBoost` `FastAPI` `Docker` `Streamlit` `SHAP` — **85.2% F1** · **98.2% ROC-AUC**
-
-**[GroqCloud Integration — Corsair](https://github.com/corsairdev/corsair/pull/877)** · merged
-Integration plugin adding GroqCloud support: audio transcription/translation, chat completion, model listing, and TTS voice listing, with Zod validation, rate-limit handling, and automated tests.
-
-**[Studio by AI21 Labs Integration — Corsair](https://github.com/corsairdev/corsair/pull/918)** · merged
-Integration plugin for AI21's Studio API — chat completions, library file management, and Maestro run creation/retrieval, with typed schemas and 17/17 passing tests.
-
-**[Rate Limits & Budget Constraints — Corsair](https://github.com/corsairdev/corsair/pull/937)**
-Added global, per-tenant, and per-plugin usage limits with time-windowed quotas and atomic usage counters at the permission/integration layer, with full test coverage.
+| Project | What It Does | Stack & Key Results |
+| :--- | :--- | :--- |
+| **[Sentinel](https://github.com/KSKeerthivasan/Fraud-Detection)** | Explainable credit card fraud detection with leak-proof SMOTE inside 5-fold Stratified CV, Bayesian prior recalibration (`β = 0.00173`), and per-transaction TreeSHAP explanations behind a React risk terminal. | `Python` `XGBoost` `FastAPI` `React` `TypeScript` `Docker` · **98.2% ROC-AUC · 96.2% Precision · 0.0004 Brier** |
+| **[Inkloom AI](https://github.com/KSKeerthivasan/brand-governance-platform)** | CodeStar 30 hackathon MVP for pre-publication brand governance: deterministic rule checks with PDF source citations, SHA-256 version-bound human approvals, and Pillow static-image checks. | `Python 3.12` `FastAPI` `SQLAlchemy 2.0` `PostgreSQL` `React 19` `TypeScript` `Vite` |
+| **[UI-Skill](https://github.com/KSKeerthivasan/UI-Skill)** | `modern-ui-architect` — MIT-licensed AI coding agent skill locking a non-repeating 12-dimension UI/UX design system aligned with WCAG 2.2 and OKLCH tokens. | `SKILL.md` `CSS` `WCAG 2.2` `OKLCH` · **~95% fewer build tokens after kickoff** |
+| **[README-Skill](https://github.com/KSKeerthivasan/README-Skill)** | `readme-toolkit` v2.0 — on-demand documentation skill with a 9-section enterprise blueprint and an anti-repeat taxonomy across 8 diagram formats. | `SKILL.md` `Markdown` `SVG` `D2` |
 
 ---
 
-### GitHub Stats
+### Open Source Contributions
 
-<div align="center">
+Merged pull requests to **[corsairdev/corsair](https://github.com/corsairdev/corsair)**:
 
-<img src="https://gh-stats.work/api?username=KSKeerthivasan&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" height="165"/>
-<img src="https://gh-stats.work/api/top-langs/?username=KSKeerthivasan&layout=compact&hide_border=true" alt="Top Languages" height="165"/>
+- **[PR #877 — GroqCloud Integration](https://github.com/corsairdev/corsair/pull/877)** · `merged` · *20 files, +1,896 / -26 lines*  
+  Added the GroqCloud plugin ([branch](https://github.com/KSKeerthivasan/corsair/tree/feat/groqcloud-plugin)) with chat completions/responses, audio transcription & translation, voice listing, model metadata caching, rate-limit retries, multipart timeouts, and Jest unit/regression suites.
+- **[PR #918 — Studio by AI21 Labs Integration](https://github.com/corsairdev/corsair/pull/918)** · `merged` · *17 files, +1,694 lines*  
+  Added `@corsair-dev/studiobyai21labs` with API-key authentication, chat completions, full library file CRUD, and Maestro run creation/retrieval — zero new runtime dependencies, passing Biome lint, typecheck, build, and **17/17 Jest tests**.
 
-</div>
+---
+
+### Tech Stack
+
+<picture>
+  <source srcset="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=dark" media="(prefers-color-scheme: dark)">
+  <img src="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=light" alt="Tech Stack Icons" />
+</picture>
+
+- **Languages:** Java, Python, TypeScript, SQL
+- **ML & Data:** scikit-learn, XGBoost, imbalanced-learn (SMOTE), SHAP (TreeSHAP), Pillow, PyPDF
+- **Web & Backend:** FastAPI, React, Vite, Tailwind CSS, SQLAlchemy, Alembic, PostgreSQL, Streamlit, Recharts, REST APIs
+- **Tooling & CI/CD:** Git, GitHub, Docker, Docker Compose, GitHub Actions, pnpm, Jest, Vitest, Pytest, Biome, tsup
 
 ---
 
 <div align="center">
-
-📫 **kskvasan2007@gmail.com** · Chennai, India
-
+  <sub>Open to software engineering &amp; applied ML internships · <a href="mailto:kskvasan2007@gmail.com">kskvasan2007@gmail.com</a></sub>
 </div>
