@@ -1,0 +1,29 @@
+# Keerthivasan K S
+
+> Aspiring AI Engineer & B.Tech AI & Data Science undergraduate (Saveetha Engineering College, Chennai, 2024–2028, CGPA 8.41). Builds reusable AI coding-agent skills (SKILL.md), explainable ML systems, full-stack web apps, and merged open-source LLM provider plugins.
+
+## Links
+- GitHub: https://github.com/KSKeerthivasan
+- LinkedIn: https://www.linkedin.com/in/keerthivasanks/
+- Email: kskvasan2007@gmail.com
+- Location: Chennai, India
+
+## Experience & Recognition
+- Data Science Intern — BICS Global, Chennai (Jul 2025 – Aug 2025)
+- National Finalist — CodeStar 30 by WeCode Coders (Oct – Nov 2026): Ranked 19th among 50 finalist teams selected from 1,092 total teams; Team Leader of Axiom One. Verify: https://wecodecoders.in/verify/CS30-8CD2ZU
+
+## Shipped Projects
+- Sentinel (https://github.com/KSKeerthivasan/Fraud-Detection): Explainable credit card fraud detection. Leak-proof SMOTE inside 5-fold StratifiedKFold, Bayesian prior recalibration (beta=0.00173, Brier 0.0004), TreeSHAP, FastAPI backend, React + Vite + Tailwind + TypeScript terminal, Docker Compose, GitHub Actions CI. Metrics: 98.2% ROC-AUC, 87.0% PR-AUC, 85.2% F1, 96.2% precision, 76.6% recall.
+- Inkloom AI (https://github.com/KSKeerthivasan/brand-governance-platform): CodeStar 30 hackathon MVP for deterministic brand governance & content integrity. Traceable PDF source citations, SHA-256 version-bound human approvals, Pillow static-image checks. Stack: Python 3.12, FastAPI, SQLAlchemy 2.0, PostgreSQL, React 19, TypeScript, Vite.
+- UI-Skill / modern-ui-architect (https://github.com/KSKeerthivasan/UI-Skill): MIT-licensed SKILL.md workflow enforcing a non-repeating 12-dimension UI/UX design system aligned with WCAG 2.2 and OKLCH tokens.
+- README-Skill / readme-toolkit v2.0 (https://github.com/KSKeerthivasan/README-Skill): MIT-licensed SKILL.md documentation workflow with a 9-section enterprise blueprint and an anti-repeat taxonomy across 8 diagram formats.
+
+## Merged Open-Source Contributions
+- corsairdev/corsair PR #877 (https://github.com/corsairdev/corsair/pull/877): GroqCloud integration plugin (20 files, +1,896 / -26 lines).
+- corsairdev/corsair PR #918 (https://github.com/corsairdev/corsair/pull/918): Studio by AI21 Labs integration plugin (17 files, +1,694 lines, 17/17 Jest tests passing).
+
+## Technical Stack
+- Languages: Java, Python, TypeScript, SQL
+- ML & Data: scikit-learn, XGBoost, imbalanced-learn (SMOTE), SHAP (TreeSHAP), Pillow, PyPDF
+- Web & Backend: FastAPI, React, Vite, Tailwind CSS, SQLAlchemy, Alembic, PostgreSQL, Streamlit, Recharts, REST APIs
+- Tooling & Testing: Git, GitHub, Docker, Docker Compose, GitHub Actions, pnpm, Jest, Vitest, Pytest, Biome, tsup
