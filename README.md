@@ -50,10 +50,10 @@ Merged pull requests to **[corsairdev/corsair](https://github.com/corsairdev/cor
 
 ### Tech Stack
 
-<picture>
-  <source srcset="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=dark" media="(prefers-color-scheme: dark)">
-  <img src="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=light" alt="Tech Stack Icons" />
-</picture>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=dark#gh-dark-mode-only" alt="Tech Stack Icons" height="40" />
+  <img src="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=light#gh-light-mode-only" alt="Tech Stack Icons" height="40" />
+</p>
 
 - **Languages:** Java, Python, TypeScript, SQL
 - **ML & Data:** scikit-learn, XGBoost, imbalanced-learn (SMOTE), SHAP (TreeSHAP), Pillow, PyPDF
