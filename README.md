@@ -46,28 +46,19 @@ context/       ./llms.txt · ./AGENTS.md
   <img src="./assets/bar-oss.png" width="100%" alt="open source & engineering stack" />
 </p>
 
-| Contribution / Experience | Scope & Verification |
-| :--- | :--- |
-| **[Corsair PR #877 — GroqCloud Plugin](https://github.com/corsairdev/corsair/pull/877)** `merged` | `20 files · +1,896 / -26` — Chat completions/responses, audio transcription & translation, voice listing, model metadata caching, rate-limit retries, Jest unit & regression suites ([branch](https://github.com/KSKeerthivasan/corsair/tree/feat/groqcloud-plugin)). |
-| **[Corsair PR #918 — Studio by AI21 Labs](https://github.com/corsairdev/corsair/pull/918)** `merged` | `17 files · +1,694` — API-key auth, chat completions, library file CRUD, Maestro runs, zero new runtime deps, Biome lint, typecheck & **17/17 Jest tests passing**. |
-| **BICS Global — Data Science Intern** (`Jul–Aug 2025`) | Mentor-guided Data Science internship in Chennai, India. |
-
-#### Engineering Stack
-
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `Java` · `SQL` · `TypeScript` · `Python` |
-| **Agent Workflows** | `SKILL.md` · `AGENTS.md` · `llms.txt` · `WCAG 2.2` · `OKLCH` · `D2` |
-| **ML & Data** | `XGBoost` · `scikit-learn` · `imbalanced-learn (SMOTE)` · `SHAP (TreeSHAP)` · `Pillow` · `PyPDF` |
-| **Web & Backend** | `FastAPI` · `React` · `Vite` · `Tailwind CSS` · `SQLAlchemy` · `Alembic` · `PostgreSQL` · `Streamlit` |
-| **Testing & Delivery** | `Docker` · `Docker Compose` · `GitHub Actions` · `Jest` · `Vitest` · `Pytest` · `Biome` · `pnpm` · `tsup` |
+<p align="center">
+  <a href="https://github.com/corsairdev/corsair/pull/877"><img src="./assets/oss-ledger.svg" width="100%" alt="Contribution Ledger — Corsair PR #877, PR #918, and BICS Global internship" /></a>
+</p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,py,ts,postgres,fastapi,react,vite,tailwind,docker,githubactions,git,jest&theme=dark" alt="Core Stack" height="36" />
+  <img src="./assets/stack-bento.svg" width="100%" alt="Layered Engineering Stack — Languages, Agent Workflows, ML & Data, Web & Backend, Testing & DevOps" />
 </p>
 
 <p align="center">
   <sub>
+    <a href="https://github.com/corsairdev/corsair/pull/877">PR #877 (GroqCloud)</a> ·
+    <a href="https://github.com/KSKeerthivasan/corsair/tree/feat/groqcloud-plugin">PR #877 Branch</a> ·
+    <a href="https://github.com/corsairdev/corsair/pull/918">PR #918 (AI21 Labs)</a> ·
     <a href="https://wecodecoders.in/verify/CS30-8CD2ZU">CodeStar 30 Verify</a> ·
     <a href="./llms.txt"><code>llms.txt</code></a> ·
     <a href="./AGENTS.md"><code>AGENTS.md</code></a> ·

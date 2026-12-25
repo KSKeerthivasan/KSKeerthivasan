@@ -1,0 +1,82 @@
+<svg width="900" height="246" viewBox="0 0 900 246" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="ivoryGlow" cx="90%" cy="14%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#F4F2EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="peachGlow" cx="8%" cy="94%" r="50%">
+      <stop offset="0%" stop-color="#E2D0C0" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#F4F2EE" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; }
+      .serif { font-family: Georgia, 'Times New Roman', serif; font-style: italic; }
+      .lbl { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 9.5px; letter-spacing: 1.5px; fill: #6B655E; }
+      .pill { fill: #E9E4DC; stroke: #D2CAC0; stroke-width: 1; }
+      .pill-dark { fill: #151518; stroke: #151518; stroke-width: 1; }
+      .pt { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 11px; fill: #1F1D1A; }
+      .pt-light { font-family: ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 11px; fill: #F4F2EE; }
+    </style>
+  </defs>
+
+  <!-- Warm ivory editorial bento card (collectioneur DNA) -->
+  <rect x="0.5" y="0.5" width="899" height="245" rx="16" fill="#F4F2EE" stroke="#E5DFD6" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="899" height="245" rx="16" fill="url(#ivoryGlow)"/>
+  <rect x="0.5" y="0.5" width="899" height="245" rx="16" fill="url(#peachGlow)"/>
+
+  <!-- Subtle concentric orbital rings -->
+  <circle cx="810" cy="40" r="65" stroke="#111111" stroke-opacity="0.06" stroke-width="1"/>
+  <circle cx="810" cy="40" r="115" stroke="#111111" stroke-opacity="0.055" stroke-width="1"/>
+  <circle cx="810" cy="40" r="165" stroke="#111111" stroke-opacity="0.04" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <text x="28" y="34" fill="#111111" font-size="23" class="serif">engineering stack</text>
+  <text x="872" y="31" text-anchor="end" class="lbl">LAYERED · VERIFIED IN REPOS</text>
+  <line x1="28" y1="47" x2="872" y2="47" stroke="#DCD5CB" stroke-width="1"/>
+
+  <!-- Row 1: Languages -->
+  <text x="28" y="79" class="lbl">LANGUAGES</text>
+  <rect x="190" y="61" width="60" height="26" rx="8" class="pill-dark"/><text x="220" y="78" text-anchor="middle" class="pt-light">Java</text>
+  <rect x="258" y="61" width="54" height="26" rx="8" class="pill-dark"/><text x="285" y="78" text-anchor="middle" class="pt-light">SQL</text>
+  <rect x="320" y="61" width="96" height="26" rx="8" class="pill-dark"/><text x="368" y="78" text-anchor="middle" class="pt-light">TypeScript</text>
+  <rect x="424" y="61" width="74" height="26" rx="8" class="pill-dark"/><text x="461" y="78" text-anchor="middle" class="pt-light">Python</text>
+
+  <!-- Row 2: Agent Workflows -->
+  <text x="28" y="116" class="lbl">AGENT WORKFLOWS</text>
+  <rect x="190" y="98" width="84" height="26" rx="8" class="pill"/><text x="232" y="115" text-anchor="middle" class="pt">SKILL.md</text>
+  <rect x="282" y="98" width="90" height="26" rx="8" class="pill"/><text x="327" y="115" text-anchor="middle" class="pt">AGENTS.md</text>
+  <rect x="380" y="98" width="84" height="26" rx="8" class="pill"/><text x="422" y="115" text-anchor="middle" class="pt">llms.txt</text>
+  <rect x="472" y="98" width="86" height="26" rx="8" class="pill"/><text x="515" y="115" text-anchor="middle" class="pt">WCAG 2.2</text>
+  <rect x="566" y="98" width="66" height="26" rx="8" class="pill"/><text x="599" y="115" text-anchor="middle" class="pt">OKLCH</text>
+  <rect x="640" y="98" width="46" height="26" rx="8" class="pill"/><text x="663" y="115" text-anchor="middle" class="pt">D2</text>
+
+  <!-- Row 3: ML & Data -->
+  <text x="28" y="153" class="lbl">ML &amp; DATA</text>
+  <rect x="190" y="135" width="78" height="26" rx="8" class="pill"/><text x="229" y="152" text-anchor="middle" class="pt">XGBoost</text>
+  <rect x="276" y="135" width="106" height="26" rx="8" class="pill"/><text x="329" y="152" text-anchor="middle" class="pt">scikit-learn</text>
+  <rect x="390" y="135" width="66" height="26" rx="8" class="pill"/><text x="423" y="152" text-anchor="middle" class="pt">SMOTE</text>
+  <rect x="464" y="135" width="82" height="26" rx="8" class="pill"/><text x="505" y="152" text-anchor="middle" class="pt">TreeSHAP</text>
+  <rect x="554" y="135" width="70" height="26" rx="8" class="pill"/><text x="589" y="152" text-anchor="middle" class="pt">Pillow</text>
+  <rect x="632" y="135" width="66" height="26" rx="8" class="pill"/><text x="665" y="152" text-anchor="middle" class="pt">PyPDF</text>
+
+  <!-- Row 4: Web & Backend -->
+  <text x="28" y="190" class="lbl">WEB &amp; BACKEND</text>
+  <rect x="190" y="172" width="76" height="26" rx="8" class="pill"/><text x="228" y="189" text-anchor="middle" class="pt">FastAPI</text>
+  <rect x="274" y="172" width="66" height="26" rx="8" class="pill"/><text x="307" y="189" text-anchor="middle" class="pt">React</text>
+  <rect x="348" y="172" width="56" height="26" rx="8" class="pill"/><text x="376" y="189" text-anchor="middle" class="pt">Vite</text>
+  <rect x="412" y="172" width="90" height="26" rx="8" class="pill"/><text x="457" y="189" text-anchor="middle" class="pt">Tailwind</text>
+  <rect x="510" y="172" width="102" height="26" rx="8" class="pill"/><text x="561" y="189" text-anchor="middle" class="pt">SQLAlchemy</text>
+  <rect x="620" y="172" width="100" height="26" rx="8" class="pill"/><text x="670" y="189" text-anchor="middle" class="pt">PostgreSQL</text>
+  <rect x="728" y="172" width="88" height="26" rx="8" class="pill"/><text x="772" y="189" text-anchor="middle" class="pt">Streamlit</text>
+
+  <!-- Row 5: Testing & Delivery -->
+  <text x="28" y="227" class="lbl">TESTING &amp; DEVOPS</text>
+  <rect x="190" y="209" width="70" height="26" rx="8" class="pill"/><text x="225" y="226" text-anchor="middle" class="pt">Docker</text>
+  <rect x="268" y="209" width="118" height="26" rx="8" class="pill"/><text x="327" y="226" text-anchor="middle" class="pt">GitHub Actions</text>
+  <rect x="394" y="209" width="56" height="26" rx="8" class="pill"/><text x="422" y="226" text-anchor="middle" class="pt">Jest</text>
+  <rect x="458" y="209" width="68" height="26" rx="8" class="pill"/><text x="492" y="226" text-anchor="middle" class="pt">Vitest</text>
+  <rect x="534" y="209" width="68" height="26" rx="8" class="pill"/><text x="568" y="226" text-anchor="middle" class="pt">Pytest</text>
+  <rect x="610" y="209" width="64" height="26" rx="8" class="pill"/><text x="642" y="226" text-anchor="middle" class="pt">Biome</text>
+  <rect x="682" y="209" width="58" height="26" rx="8" class="pill"/><text x="711" y="226" text-anchor="middle" class="pt">pnpm</text>
+  <rect x="748" y="209" width="58" height="26" rx="8" class="pill"/><text x="777" y="226" text-anchor="middle" class="pt">tsup</text>
+</svg>
